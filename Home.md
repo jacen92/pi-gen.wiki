@@ -6,10 +6,9 @@ Pi-gen features:
 * Customize image name, hostname, user name and password and root password
 * Select default locales and keyboard
 * Enable ssh
-
-Next features:
 * Iptables with strict rules (drop all except ssh)
 * nodejs and npm available
 * Customize free space on default image (400MB by default)
-* Add aliases
+
+Next features:
 * a custom usefull login message (with load, free space and ip)
