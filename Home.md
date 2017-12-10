@@ -10,8 +10,3 @@ Pi-gen features:
 * nodejs and npm available
 * docker and docker-compose available
 * Customize free space on default image (400MB by default)
-
-Next features:
-* a custom usefull pre-login message (with load, free space and ip)
-* gitlab-ce
-* docker-composition
