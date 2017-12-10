@@ -1,0 +1,1 @@
+Edit the file stage2/01-sys-tweaks/files/pre-login-msg then regen an image
